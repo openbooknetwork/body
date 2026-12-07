@@ -7,8 +7,8 @@
     "dev": "kitap dev"
   },
   "dependencies": {
-    "@openbooknetwork/beden": "^0.3.2",
-    "@openbooknetwork/kitap": "^0.7.4"
+    "@openbooknetwork/beden": "^0.3.3",
+    "@openbooknetwork/kitap": "^0.10.1"
   },
   "description": "Open Body Book: step-through models of the human body, an educational project",
   "version": "0.2.3",
